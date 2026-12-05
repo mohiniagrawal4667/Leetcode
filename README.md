@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0018-4sum](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0039-combination-sum) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0018-4sum](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0018-4sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0031-next-permutation) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0018-4sum) |
 | [0169-majority-element](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0169-majority-element) |
 | [0389-find-the-difference](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0389-find-the-difference) |
 | [0792-number-of-matching-subsequences](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0792-number-of-matching-subsequences) |
