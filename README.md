@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0038-count-and-say](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/mohiniagrawal4667/Leetcode/tree/master/0071-simplify-path) |
